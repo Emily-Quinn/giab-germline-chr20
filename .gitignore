@@ -9,3 +9,4 @@
 *.fna
 *.fna.gz
 *.fai
+slurm/logs/
