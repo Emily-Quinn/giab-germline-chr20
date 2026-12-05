@@ -19,8 +19,8 @@ cd "$REF_DIR"
 
 echo "Start: $(date)"
 samtools --version | head -1
-bwa 2>&1 | grep Version
-gatk --version | grep GATK
+bwa 2>&1 | grep Version || true
+gatk --version
 
 echo "== samtools faidx =="
 samtools faidx "$REF"
